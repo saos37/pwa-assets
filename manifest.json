@@ -5,7 +5,7 @@
   "start_url": "https://saosweb.blogspot.com",
   "display": "standalone",
   "background_color": "#000000",
-  "theme_color": "#03a13e",
+  "theme_color": "#000000",
   "orientation": "portrait-primary",
   "icons": [
     {
