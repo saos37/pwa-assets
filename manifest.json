@@ -4,12 +4,12 @@
   "description": "Mursyid TQN Suryalaya",
   "start_url": "https://saosweb.blogspot.com",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#128C7E",
+  "background_color": "#000000",
+  "theme_color": "#03a13e",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgWvXR_1TMKSTWlQbhJNZWNgIrHqXbs_6JlzLZwf4Ifq2jSN-TnLfPCCUJFKjXV9exMu5puAUtrKEQZpm4jnxu0q0jxQlhyphenhyphen2YmRumZBTJ9j5kwlL_STKhqsfWZBRBr__IEkUCD3Jjof4bQ11y5MTM6uMs_SoAx2oj1wtBRYnBr3Tfn3pglU_u2vD98x_zX/s192/abaah192.jpeg",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhamhp3937IlDDqMJc8ak6VOyrSfUOxmccdEuvUbXfjmjPDqOimsJTCsV9X0eeuIaUW1avwvTMSgyLiOm3uh5ZaoDiIHLywCeE5iLHG9n5WT0j8vQxUDqkPDXukssajc2HYySaPffo8cDt-duE9ZstSMH0mp6aMLHeYKcDFp4CiJlSgxq8/s1600/aap.jpg",
       "sizes": "192x192",
       "type": "image/png"
     },
